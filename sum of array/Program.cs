@@ -16,35 +16,42 @@ class Program
      } */
     class Person
     {
-        private string name;
-        private int age;
-        public string Name { get { return name; } set { name = value; } }
-        public int Age { get { return age; } set { age = value; } }
+        public string Name { get; set; }
+        public int Age { get; set; }
+        /* public string Name { get => name; set => name = value; }
+         public int Age { get => age; set => age = value; }*/
+        /* public string Name
+         {
+             get
+             {
+                 return name;
+             }
+             set
+             {
+                 name = !string.IsNullOrEmpty(value) ? value : "Invalid input";
+             }
+         }
+         public int Age
+         {
+             get
+             {
+                 return age;
+             }
+             set
+             {
+                 age = value >= 0 && value <= 150 ? value : -1;
+             }
+         }*/
 
-        public Person()
-        {
-            this.name = "";
-            this.age = 0;
-        }
-        public Person(string name)
-        {
-            this.name = name;
-            this.age = 0;
-        }
-        public Person(int age)
-        {
-            this.name = " ";
-            this.age = age;
-        }
         public Person(string name, int age)
         {
-            this.name = name;
-            this.age = age;
+            Name = name;
+            Age = age;
         }
 
         public string ReturnDetails()
         {
-            return $"Name : {name} Age : {age}";
+            return $"Name : {Name} Age : {Age}";
         }
     }
     public static void Main(string[] args)
@@ -54,10 +61,9 @@ class Program
         Console.WriteLine("Enter your age:");
         int age = Convert.ToInt32(Console.ReadLine());
         Person person = new Person(name, age);
-        if (!string.IsNullOrEmpty(person.Name) && person.Age > -1)
-        {
-            Console.WriteLine(person.ReturnDetails());
-        }
+
+        Console.WriteLine(person.ReturnDetails());
+
 
     }
 
