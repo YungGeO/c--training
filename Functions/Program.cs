@@ -24,8 +24,8 @@
     }
     public static void Main(string[] args)
     {
-        string name = Name();
-        Greet(name);
+
+        Greet(Name());
 
     }
 }
