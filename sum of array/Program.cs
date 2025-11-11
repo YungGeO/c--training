@@ -5,18 +5,23 @@ class Program
 {
     public static void Main(string[] args)
     {
-        try
+        bool looping = true;
+        while (looping)
         {
-            Console.WriteLine("Enter number");
-            int num = Convert.ToInt32(Console.ReadLine());
-        }
-        catch (FormatException)
-        {
-            Console.WriteLine("Error:Wrong Format !");
-        }
-        catch (Exception)
-        {
-            Console.WriteLine("SOMETHING WENT WRONG OMG.!");
+            try
+            {
+                Console.WriteLine("Enter number");
+                int num = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine(num);
+                looping = false;
+            }
+
+            catch (Exception e)
+            {
+
+                Console.WriteLine($"error:{e.Message}");
+            }
+
         }
 
 
