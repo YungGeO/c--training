@@ -1,0 +1,15 @@
+D:\c# training\Functions\obj\Debug\net8.0\Functions.GeneratedMSBuildEditorConfig.editorconfig
+D:\c# training\Functions\obj\Debug\net8.0\Functions.AssemblyInfoInputs.cache
+D:\c# training\Functions\obj\Debug\net8.0\Functions.AssemblyInfo.cs
+D:\c# training\Functions\obj\Debug\net8.0\Functions.csproj.CoreCompileInputs.cache
+D:\c# training\Functions\obj\Debug\net8.0\Functions.sourcelink.json
+D:\c# training\Functions\bin\Debug\net8.0\Functions.exe
+D:\c# training\Functions\bin\Debug\net8.0\Functions.deps.json
+D:\c# training\Functions\bin\Debug\net8.0\Functions.runtimeconfig.json
+D:\c# training\Functions\bin\Debug\net8.0\Functions.dll
+D:\c# training\Functions\bin\Debug\net8.0\Functions.pdb
+D:\c# training\Functions\obj\Debug\net8.0\Functions.dll
+D:\c# training\Functions\obj\Debug\net8.0\refint\Functions.dll
+D:\c# training\Functions\obj\Debug\net8.0\Functions.pdb
+D:\c# training\Functions\obj\Debug\net8.0\Functions.genruntimeconfig.cache
+D:\c# training\Functions\obj\Debug\net8.0\ref\Functions.dll
