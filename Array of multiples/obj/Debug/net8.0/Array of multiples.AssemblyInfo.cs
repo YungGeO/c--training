@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Array of multiples")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5711e77fafe40b2ea39ed0cceaf520dfa02fcb2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4beccf73392bb1bd68a6fa7cb53987a27198aad0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Array of multiples")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Array of multiples")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

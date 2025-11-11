@@ -28,7 +28,7 @@ class Program
         }
         foreach (var number in result)
         {
-            Console.Write(number);
+            Console.Write($"{number} ");
         }
     }
 }
