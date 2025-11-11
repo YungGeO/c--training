@@ -16,8 +16,11 @@ class Program
      } */
     class Person
     {
-        public string name;
-        public int age;
+        private string name;
+        private int age;
+        public string Name { get { return name; } set { name = value; } }
+        public int Age { get { return age; } set { age = value; } }
+
         public Person()
         {
             this.name = "";
@@ -51,7 +54,7 @@ class Program
         Console.WriteLine("Enter your age:");
         int age = Convert.ToInt32(Console.ReadLine());
         Person person = new Person(name, age);
-        if (!string.IsNullOrEmpty(person.name) && person.age > -1)
+        if (!string.IsNullOrEmpty(person.Name) && person.Age > -1)
         {
             Console.WriteLine(person.ReturnDetails());
         }
