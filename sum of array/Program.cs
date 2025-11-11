@@ -18,6 +18,21 @@ class Program
     {
         public string name;
         public int age;
+        public Person()
+        {
+            this.name = "";
+            this.age = 0;
+        }
+        public Person(string name)
+        {
+            this.name = name;
+            this.age = 0;
+        }
+        public Person(int age)
+        {
+            this.name = " ";
+            this.age = age;
+        }
         public Person(string name, int age)
         {
             this.name = name;
