@@ -6,12 +6,19 @@ class Program
     public static void Main(string[] args)
     {
         int[] numbers = new int[] { 0, 2, 3, 4, 1, 5, 6 };
-        Console.WriteLine();
-        Console.WriteLine(SumOfNumbers(numbers));
-        foreach (var item in numbers)
+        if (SumOfNumbers(numbers, out int total))
         {
-            Console.Write($"{item} ");
+            foreach (var item in numbers)
+            {
+                Console.Write($"{item} ");
+            }
+            Console.WriteLine($"Total:{total}");
         }
+        else
+        {
+            Console.WriteLine("the array is empty");
+        }
+
 
         Array.Sort(numbers);
         foreach (var item in numbers)
@@ -19,13 +26,18 @@ class Program
             Console.Write($"{item} ");
         }
     }
-    static int SumOfNumbers(int[] numbers)
+    static bool SumOfNumbers(int[] numbers, out int total)
     {
-        int total = 0;
-        foreach (var num in numbers)
+        total = 0;
+        if (numbers.Length > 0)
         {
-            total += num;
+            foreach (var num in numbers)
+            {
+                total += num;
+            }
+            return true;
         }
-        return total;
+        return false;
+
     }
 }
