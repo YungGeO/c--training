@@ -1,4 +1,5 @@
 ﻿using System.Security.Principal;
+using System.Transactions;
 
 class Program
 {
@@ -6,8 +7,16 @@ class Program
     {
         List<int> even = new List<int>();
         List<int> odd = new List<int>();
+        int number;
+        Console.WriteLine("give me the numbers you want to find out how many are odd or even");
 
-        for (int i = 0; i < 20; i++)
+        while (!int.TryParse(Console.ReadLine(), out number))
+        {
+            Console.WriteLine($"please enter a valid integer your input is not a valid option");
+        }
+        ;
+
+        for (int i = 0; i < number; i++)
         {
             if (i % 2 == 0)
             {

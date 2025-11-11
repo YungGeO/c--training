@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("even list")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94dd03f392a403c9f329828414e535c38899380e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1557555de3f37309b937ff3ed8a4fc9640315c20")]
 [assembly: System.Reflection.AssemblyProductAttribute("even list")]
 [assembly: System.Reflection.AssemblyTitleAttribute("even list")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
