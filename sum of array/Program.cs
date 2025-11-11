@@ -5,39 +5,18 @@ class Program
 {
     public static void Main(string[] args)
     {
-        int[] numbers = new int[] { 0, 2, 3, 4, 1, 5, 6 };
-        if (SumOfNumbers(numbers, out int total))
+        try
         {
-            foreach (var item in numbers)
-            {
-                Console.Write($"{item} ");
-            }
-            Console.WriteLine($"Total:{total}");
+            Console.WriteLine("Enter number");
+            int num = Convert.ToInt32(Console.ReadLine());
         }
-        else
+        catch (Exception)
         {
-            Console.WriteLine("the array is empty");
+
         }
 
 
-        Array.Sort(numbers);
-        foreach (var item in numbers)
-        {
-            Console.Write($"{item} ");
-        }
-    }
-    static bool SumOfNumbers(int[] numbers, out int total)
-    {
-        total = 0;
-        if (numbers.Length > 0)
-        {
-            foreach (var num in numbers)
-            {
-                total += num;
-            }
-            return true;
-        }
-        return false;
 
     }
+
 }
