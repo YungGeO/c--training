@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sum of array")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c70208cae922add8cf5c6021da134d337dde9454")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+33dceadc880e6bb610934ae588ff761df1caf7bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("sum of array")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sum of array")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
