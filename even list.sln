@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Array of multiples", "Array
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Functions", "Functions\Functions.csproj", "{51BAF570-F51B-4E3B-AB08-66FEED330396}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sum of array", "sum of array\sum of array.csproj", "{5111EECA-5D01-448F-B6C8-CC89ADEAE003}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -32,6 +34,10 @@ Global
 		{51BAF570-F51B-4E3B-AB08-66FEED330396}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{51BAF570-F51B-4E3B-AB08-66FEED330396}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{51BAF570-F51B-4E3B-AB08-66FEED330396}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5111EECA-5D01-448F-B6C8-CC89ADEAE003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5111EECA-5D01-448F-B6C8-CC89ADEAE003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5111EECA-5D01-448F-B6C8-CC89ADEAE003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5111EECA-5D01-448F-B6C8-CC89ADEAE003}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{1DB4D9C3-FF6F-4376-ADA3-22A6E9CC2DD4} = {9E10A686-9D01-441D-A38B-233434B7A060}

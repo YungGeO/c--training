@@ -1,0 +1,15 @@
+D:\c# training\sum of array\bin\Debug\net8.0\sum of array.exe
+D:\c# training\sum of array\bin\Debug\net8.0\sum of array.deps.json
+D:\c# training\sum of array\bin\Debug\net8.0\sum of array.runtimeconfig.json
+D:\c# training\sum of array\bin\Debug\net8.0\sum of array.dll
+D:\c# training\sum of array\bin\Debug\net8.0\sum of array.pdb
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.GeneratedMSBuildEditorConfig.editorconfig
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.AssemblyInfoInputs.cache
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.AssemblyInfo.cs
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.csproj.CoreCompileInputs.cache
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.sourcelink.json
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.dll
+D:\c# training\sum of array\obj\Debug\net8.0\refint\sum of array.dll
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.pdb
+D:\c# training\sum of array\obj\Debug\net8.0\sum of array.genruntimeconfig.cache
+D:\c# training\sum of array\obj\Debug\net8.0\ref\sum of array.dll
