@@ -7,6 +7,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "odd", "odd", "{9E10A686-9D0
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "even list", "odd\even list\even list.csproj", "{1DB4D9C3-FF6F-4376-ADA3-22A6E9CC2DD4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Array of multiples", "Array of multiples\Array of multiples.csproj", "{153E0228-D253-4DA3-BDF0-F6828B11B524}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,6 +22,10 @@ Global
 		{1DB4D9C3-FF6F-4376-ADA3-22A6E9CC2DD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1DB4D9C3-FF6F-4376-ADA3-22A6E9CC2DD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1DB4D9C3-FF6F-4376-ADA3-22A6E9CC2DD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{153E0228-D253-4DA3-BDF0-F6828B11B524}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{153E0228-D253-4DA3-BDF0-F6828B11B524}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{153E0228-D253-4DA3-BDF0-F6828B11B524}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{153E0228-D253-4DA3-BDF0-F6828B11B524}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{1DB4D9C3-FF6F-4376-ADA3-22A6E9CC2DD4} = {9E10A686-9D01-441D-A38B-233434B7A060}

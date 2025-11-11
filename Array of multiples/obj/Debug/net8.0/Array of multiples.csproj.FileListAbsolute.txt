@@ -1,0 +1,15 @@
+D:\c# training\Array of multiples\bin\Debug\net8.0\Array of multiples.exe
+D:\c# training\Array of multiples\bin\Debug\net8.0\Array of multiples.deps.json
+D:\c# training\Array of multiples\bin\Debug\net8.0\Array of multiples.runtimeconfig.json
+D:\c# training\Array of multiples\bin\Debug\net8.0\Array of multiples.dll
+D:\c# training\Array of multiples\bin\Debug\net8.0\Array of multiples.pdb
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.GeneratedMSBuildEditorConfig.editorconfig
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.AssemblyInfoInputs.cache
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.AssemblyInfo.cs
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.csproj.CoreCompileInputs.cache
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.sourcelink.json
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.dll
+D:\c# training\Array of multiples\obj\Debug\net8.0\refint\Array of multiples.dll
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.pdb
+D:\c# training\Array of multiples\obj\Debug\net8.0\Array of multiples.genruntimeconfig.cache
+D:\c# training\Array of multiples\obj\Debug\net8.0\ref\Array of multiples.dll
