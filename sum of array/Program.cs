@@ -38,11 +38,24 @@ class Program
             this.name = name;
             this.age = age;
         }
+
+        public string ReturnDetails()
+        {
+            return $"Name : {name} Age : {age}";
+        }
     }
     public static void Main(string[] args)
     {
-        Person person = new Person("George", 23);
-        Console.WriteLine($"{person.name}, {person.age}");
+        Console.WriteLine("Enter your name:");
+        string? name = Console.ReadLine();
+        Console.WriteLine("Enter your age:");
+        int age = Convert.ToInt32(Console.ReadLine());
+        Person person = new Person(name, age);
+        if (!string.IsNullOrEmpty(person.name) && person.age > -1)
+        {
+            Console.WriteLine(person.ReturnDetails());
+        }
+
     }
 
 }
