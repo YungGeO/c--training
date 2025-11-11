@@ -10,9 +10,13 @@ class Program
             Console.WriteLine("Enter number");
             int num = Convert.ToInt32(Console.ReadLine());
         }
+        catch (FormatException)
+        {
+            Console.WriteLine("Error:Wrong Format !");
+        }
         catch (Exception)
         {
-
+            Console.WriteLine("SOMETHING WENT WRONG OMG.!");
         }
 
 
