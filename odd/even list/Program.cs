@@ -23,9 +23,9 @@ class Program
             Console.Write($"{num} ");
         }
         Console.WriteLine();
-        foreach (var num in odd)
+        for (int i = 0; i < odd.Count; i++)
         {
-            Console.Write($"{num} "); ;
+            Console.Write($"{odd[i]} ");
         }
     }
 }
